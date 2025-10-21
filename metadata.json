@@ -1,0 +1,5 @@
+{
+  "name": "Teens for Good",
+  "description": "A platform for teenagers to get rewarded for their community service. Teens can submit activities, get them verified by NGOs, and earn points to redeem for rewards. This MVP simulates the entire KYC and activity verification workflow.",
+  "requestFramePermissions": []
+}
